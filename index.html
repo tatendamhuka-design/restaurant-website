@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="The Coastal Kitchen - Durban's premier restaurant offering fresh seafood, authentic South African cuisine, and breathtaking ocean views. Book your table today!">
+    <title>The Coastal Kitchen | Durban's Finest Restaurant</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ========== HEADER / NAVIGATION ========== -->
+<header class="header">
+    <nav class="navbar container">
+        <div class="logo">
+            <i class="fas fa-utensils"></i>
+            <div>
+                <span class="logo-main">The Coastal Kitchen</span>
+                <span class="logo-tag">Est. 2015</span>
+            </div>
+        </div>
+        <ul class="nav-menu" id="nav-menu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#menu" class="nav-link">Menu</a></li>
+            <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="header-cta">
+            <a href="#reservation" class="book-btn"><i class="fas fa-calendar-alt"></i> Book a Table</a>
+        </div>
+        <div class="hamburger" id="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <!-- ========== HERO SECTION ========== -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+            <div class="hero-text">
+                <span class="hero-tag">Welcome to The Coastal Kitchen</span>
+                <h1>Experience Fine Dining <br>By The Ocean</h1>
+                <p>Fresh seafood • Authentic South African cuisine • Ocean views • Award-winning chefs</p>
+                <div class="hero-buttons">
+                    <a href="#reservation" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Reserve Your Table</a>
+                    <a href="#menu" class="btn btn-outline"><i class="fas fa-utensil-spoon"></i> View Our Menu</a>
+                </div>
+                <div class="hero-features">
+                    <div><i class="fas fa-check-circle"></i> Fresh Daily Catch</div>
+                    <div><i class="fas fa-check-circle"></i> Ocean View Terrace</div>
+                    <div><i class="fas fa-check-circle"></i> Award Winning Wine List</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== OPENING HOURS BAR ========== -->
+    <section class="hours-bar">
+        <div class="container">
+            <div class="hours-grid">
+                <div class="hour-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Opening Hours</h4>
+                        <p>Mon - Fri: 11am - 10pm | Sat - Sun: 9am - 11pm</p>
+                    </div>
+                </div>
+                <div class="hour-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <h4>Call for Reservations</h4>
+                        <p><a href="tel:+27311234567">(031) 123 4567</a></p>
+                    </div>
+                </div>
+                <div class="hour-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Location</h4>
+                        <p>45 Beach Road, Umhlanga Rocks, Durban</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-content">
+                    <span class="section-subtitle">Our Story</span>
+                    <h2>Where Fresh Flavors Meet Ocean Views</h2>
+                    <p>Founded in 2015, The Coastal Kitchen has become a beloved destination for food lovers seeking authentic South African cuisine with a modern twist. Our passion for fresh, locally-sourced ingredients and our stunning oceanfront location create an unforgettable dining experience.</p>
+                    <p>Led by award-winning Chef Michael van der Merwe, our kitchen celebrates the rich culinary heritage of the KZN coast, from freshly caught seafood to traditional South African favorites with a contemporary flair.</p>
+                    <div class="about-features">
+                        <div><i class="fas fa-fish"></i> Daily fresh catch from local fishermen</div>
+                        <div><i class="fas fa-wine-glass-alt"></i> Curated wine list featuring South African estates</div>
+                        <div><i class="fas fa-leaf"></i> Sustainable, farm-to-table ingredients</div>
+                    </div>
+                    <a href="#reservation" class="btn btn-primary-outline">Book Your Experience →</a>
+                </div>
+                <div class="about-image">
+                    <img src="images/food1.jpg" alt="Chef preparing fresh seafood">
+                    <div class="experience-badge">
+                        <span>10+</span>
+                        <p>Years of Excellence</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== MENU SECTION ========== -->
+    <section id="menu" class="menu section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Our Menu</span>
+                <h2>Signature Dishes</h2>
+                <p>Experience the finest flavors of the South African coast</p>
+            </div>
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="starters">Starters</button>
+                <button class="category-btn" data-category="mains">Main Courses</button>
+                <button class="category-btn" data-category="seafood">Seafood Specials</button>
+                <button class="category-btn" data-category="desserts">Desserts</button>
+            </div>
+            <div class="menu-grid" id="menuGrid">
+                <!-- Starters -->
+                <div class="menu-item" data-category="starters">
+                    <div class="menu-image">
+                        <img src="images/food2.jpg" alt="Grilled Calamari">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Grilled Calamari</h3>
+                            <span class="menu-price">R 125</span>
+                        </div>
+                        <p>Fresh local calamari, grilled to perfection, served with lemon herb butter and crispy rocket</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="starters">
+                    <div class="menu-image">
+                        <img src="images/food3.jpg" alt="Biltong & Fig Salad">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Biltong & Fig Salad</h3>
+                            <span class="menu-price">R 95</span>
+                        </div>
+                        <p>Hand-cut beef biltong, fresh figs, aged parmesan, candied walnuts, honey balsamic glaze</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="starters">
+                    <div class="menu-image">
+                        <img src="images/food4.jpg" alt="Prawn & Chorizo">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Prawn & Chorizo</h3>
+                            <span class="menu-price">R 145</span>
+                        </div>
+                        <p>Grilled tiger prawns, spicy chorizo, garlic butter, fresh sourdough crostini</p>
+                    </div>
+                </div>
+                <!-- Main Courses -->
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-image">
+                        <img src="images/food5.jpg" alt="Lamb Shank">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Slow-Braised Lamb Shank</h3>
+                            <span class="menu-price">R 285</span>
+                        </div>
+                        <p>Red wine braised lamb shank, creamy mash, roasted vegetables, rosemary jus</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-image">
+                        <img src="images/food6.jpg" alt="Chicken Breast">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Peri-Peri Chicken Breast</h3>
+                            <span class="menu-price">R 195</span>
+                        </div>
+                        <p>Grilled free-range chicken, house peri-peri sauce, roasted sweet potato, seasonal greens</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-image">
+                        <img src="images/food7.jpg" alt="Beef Fillet">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Grass-Fed Beef Fillet</h3>
+                            <span class="menu-price">R 325</span>
+                        </div>
+                        <p>200g prime beef fillet, truffle mash, grilled asparagus, red wine reduction</p>
+                    </div>
+                </div>
+                <!-- Seafood Specials -->
+                <div class="menu-item" data-category="seafood">
+                    <div class="menu-image">
+                        <img src="images/food8.jpg" alt="Line Fish">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Grilled Line Fish</h3>
+                            <span class="menu-price">R 245</span>
+                        </div>
+                        <p>Daily catch, lemon caper butter sauce, herb couscous, seasonal vegetables</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="seafood">
+                    <div class="menu-image">
+                        <img src="images/food9.jpg" alt="Seafood Platter">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Coastal Seafood Platter</h3>
+                            <span class="menu-price">R 495</span>
+                        </div>
+                        <p>Grilled prawns, calamari, line fish, mussels, crayfish tail, garlic butter, rice, salad (serves 2)</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="seafood">
+                    <div class="menu-image">
+                        <img src="images/food10.jpg" alt="Line Fish">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Line Fish</h3>
+                            <span class="menu-price">R 245</span>
+                        </div>
+                        <p>Daily catch, lemon caper butter sauce, herb couscous, seasonal vegetables</p>
+                    </div>
+                </div>
+                <!-- Desserts -->
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-image">
+                        <img src="images/food1.jpg" alt="Malva Pudding">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Traditional Malva Pudding</h3>
+                            <span class="menu-price">R 85</span>
+                        </div>
+                        <p>Warm apricot pudding, vanilla custard, salted caramel sauce</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-image">
+                        <img src="images/food2.jpg" alt="Chocolate Fondant">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Chocolate Fondant</h3>
+                            <span class="menu-price">R 95</span>
+                        </div>
+                        <p>Warm chocolate lava cake, vanilla bean ice cream, berry compote</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-image">
+                        <img src="images/food3.jpg" alt="Creme Brulee">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Coconut Crème Brûlée</h3>
+                            <span class="menu-price">R 90</span>
+                        </div>
+                        <p>Coconut-infused vanilla custard, caramelized sugar top, fresh berries</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== RESERVATION SECTION ========== -->
+    <section id="reservation" class="reservation section-padding">
+        <div class="container">
+            <div class="reservation-wrapper">
+                <div class="reservation-info">
+                    <span class="section-subtitle">Reservations</span>
+                    <h2>Book Your Table</h2>
+                    <p>Experience the finest dining Durban has to offer. Reserve your table for an unforgettable culinary journey.</p>
+                    <div class="info-details">
+                        <div><i class="fas fa-phone-alt"></i> <strong>(031) 123 4567</strong></div>
+                        <div><i class="fab fa-whatsapp"></i> <strong>082 123 4567</strong></div>
+                        <div><i class="fas fa-envelope"></i> reservations@coastalkitchen.co.za</div>
+                    </div>
+                    <div class="private-dining">
+                        <i class="fas fa-glass-cheers"></i>
+                        <h3>Private Dining</h3>
+                        <p>Host your special event with us. We offer private dining spaces for birthdays, anniversaries, and corporate events.</p>
+                        <a href="#contact" class="learn-more">Inquire Now →</a>
+                    </div>
+                </div>
+                <div class="reservation-form">
+                    <form id="reservationForm">
+                        <h3>Make a Reservation</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="resName" placeholder="Full Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="resPhone" placeholder="Phone Number" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="email" id="resEmail" placeholder="Email Address" required>
+                            </div>
+                            <div class="form-group">
+                                <select id="resGuests" required>
+                                    <option value="">Number of Guests</option>
+                                    <option>1 person</option>
+                                    <option>2 people</option>
+                                    <option>3 people</option>
+                                    <option>4 people</option>
+                                    <option>5-6 people</option>
+                                    <option>7-8 people</option>
+                                    <option>9+ people</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="date" id="resDate" required>
+                            </div>
+                            <div class="form-group">
+                                <select id="resTime" required>
+                                    <option value="">Select Time</option>
+                                    <option>12:00 PM</option>
+                                    <option>12:30 PM</option>
+                                    <option>1:00 PM</option>
+                                    <option>6:00 PM</option>
+                                    <option>6:30 PM</option>
+                                    <option>7:00 PM</option>
+                                    <option>7:30 PM</option>
+                                    <option>8:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="resMessage" rows="3" placeholder="Special requests (dietary requirements, occasion, etc.)"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Book Now <i class="fas fa-arrow-right"></i></button>
+                        <p class="form-status" id="resFormStatus"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== GALLERY SECTION ========== -->
+    <section id="gallery" class="gallery section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Visual Feast</span>
+                <h2>Our Culinary Creations</h2>
+                <p>Experience the artistry and passion behind every dish</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/food1.jpg" alt="Seafood platter">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-camera"></i>
+                        <h4>Signature Dish</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/food2.jpg" alt="Grilled calamari">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-camera"></i>
+                        <h4>Grilled Calamari</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/food3.jpg" alt="Biltong salad">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-camera"></i>
+                        <h4>Biltong & Fig Salad</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/food4.jpg" alt="Prawn and chorizo">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-camera"></i>
+                        <h4>Prawn & Chorizo</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/food5.jpg" alt="Lamb shank">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-camera"></i>
+                        <h4>Lamb Shank</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/food6.jpg" alt="Peri-peri chicken">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-camera"></i>
+                        <h4>Peri-Peri Chicken</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/food7.jpg" alt="Beef fillet">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-camera"></i>
+                        <h4>Beef Fillet</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/food8.jpg" alt="Line fish">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-camera"></i>
+                        <h4>Grilled Line Fish</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/food9.jpg" alt="Seafood platter">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-camera"></i>
+                        <h4>Seafood Platter</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/food10.jpg" alt="Dessert">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-camera"></i>
+                        <h4>Malva Pudding</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="testimonials section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Testimonials</span>
+                <h2>What Our Guests Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"Absolutely incredible dining experience! The seafood platter was fresh and beautifully presented. The ocean view made it even more special. Highly recommend!"</p>
+                    <div class="testimonial-author">
+                        <strong>Sarah Johnson</strong>
+                        <span>Durban North</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"Best restaurant in Umhlanga! The lamb shank was perfectly cooked and the service was exceptional. Will definitely be back."</p>
+                    <div class="testimonial-author">
+                        <strong>David Naidoo</strong>
+                        <span>Ballito</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"Amazing atmosphere, friendly staff, and the malva pudding is to die for! The Coastal Kitchen is our go-to for special occasions."</p>
+                    <div class="testimonial-author">
+                        <strong>Lisa & Mark Thompson</strong>
+                        <span>Umhlanga</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2>Visit Us</h2>
+                    <p>Come experience the flavors of the coast in a beautiful oceanfront setting.</p>
+                    <div class="contact-details">
+                        <div><i class="fas fa-map-marker-alt"></i> 45 Beach Road, Umhlanga Rocks, Durban, 4320</div>
+                        <div><i class="fas fa-phone-alt"></i> (031) 123 4567</div>
+                        <div><i class="fab fa-whatsapp"></i> 082 123 4567</div>
+                        <div><i class="fas fa-envelope"></i> info@coastalkitchen.co.za</div>
+                        <div><i class="fas fa-clock"></i> Mon-Fri: 11am-10pm | Sat-Sun: 9am-11pm</div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <h3>Send Us a Message</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="contactName" placeholder="Full Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="contactEmail" placeholder="Email Address" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="contactPhone" placeholder="Phone Number">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="contactMessage" rows="4" placeholder="Your message..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fas fa-paper-plane"></i></button>
+                        <p class="form-status" id="contactFormStatus"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== NEWSLETTER SECTION ========== -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <i class="fas fa-envelope-open-text"></i>
+                <h3>Stay Updated</h3>
+                <p>Subscribe to our newsletter for special offers and new menu announcements</p>
+                <div class="newsletter-form">
+                    <input type="email" id="newsletterEmail" placeholder="Enter your email address">
+                    <button id="newsletterBtn">Subscribe</button>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-about">
+                <div class="footer-logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>The Coastal Kitchen</span>
+                </div>
+                <p>Experience the finest coastal dining in Durban. Fresh seafood, stunning ocean views, and unforgettable flavors.</p>
+                <div class="footer-badges">
+                    <span><i class="fas fa-star"></i> Award Winning</span>
+                    <span><i class="fas fa-fish"></i> Fresh Daily</span>
+                    <span><i class="fas fa-wine-glass-alt"></i> Wine List</span>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-hours">
+                <h4>Opening Hours</h4>
+                <ul>
+                    <li>Monday - Friday: 11am - 10pm</li>
+                    <li>Saturday: 9am - 11pm</li>
+                    <li>Sunday: 9am - 9pm</li>
+                    <li class="emergency-text">📞 Last orders 30 mins before closing</li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li><i class="fas fa-phone"></i> (031) 123 4567</li>
+                    <li><i class="fab fa-whatsapp"></i> 082 123 4567</li>
+                    <li><i class="fas fa-envelope"></i> info@coastalkitchen.co.za</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 The Coastal Kitchen. All rights reserved. | Designed for Portfolio Showcase</p>
+            <p class="license-info">Fine Dining • Ocean Views • Authentic South African Cuisine</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
